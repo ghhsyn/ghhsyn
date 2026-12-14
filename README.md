@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Hüseyin</h1>
 <h3 align="center">A passionate backend developer from Türkiye</h3>
 
-- 🔭 I’m currently working on **WebSite**
+- 🔭 I’m currently working on **AI Project**
 
 - 🌱 I’m currently learning **Design Pattern**
 
